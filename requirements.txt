@@ -1,0 +1,7 @@
+streamlit
+python-dotenv
+torch
+transformers
+peft
+accelerate
+safetensors
