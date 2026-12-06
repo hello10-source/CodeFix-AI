@@ -1,0 +1,25 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Model weights and checkpoints
+models/**/*.safetensors
+models/**/*.bin
+models/**/*.pt
+models/**/*.pth
+models/**/*.gguf
+
+# Large processed datasets
+data/processed/bugsinpy_all/
+data/processed/
+
+# Model checkpoints
+models/
+
+data/raw/BugsInPy/

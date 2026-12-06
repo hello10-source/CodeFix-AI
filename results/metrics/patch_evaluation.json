@@ -1,0 +1,18 @@
+{
+    "baseline": {
+        "Model": "Baseline",
+        "Patch Precision (%)": 34.53,
+        "Patch Recall (%)": 69.21,
+        "Patch F1 (%)": 46.07,
+        "Exact Patch Matches": 0,
+        "Exact Patch Match Rate (%)": 0.0
+    },
+    "fine_tuned": {
+        "Model": "Fine-tuned",
+        "Patch Precision (%)": 95.76,
+        "Patch Recall (%)": 81.39,
+        "Patch F1 (%)": 87.99,
+        "Exact Patch Matches": 1,
+        "Exact Patch Match Rate (%)": 1.75
+    }
+}

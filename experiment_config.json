@@ -1,0 +1,13 @@
+{
+    "project": "CodeFix AI",
+    "base_model": "Qwen/Qwen2.5-Coder-0.5B-Instruct",
+    "fine_tuning": "QLoRA",
+    "gpu": "Tesla T4",
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.26.0",
+    "datasets": "5.2.0",
+    "peft": "0.22.0",
+    "pandas": "2.2.3",
+    "numpy": "2.2.6"
+}

@@ -1,0 +1,23 @@
+[
+    {
+        "epoch": 1,
+        "training_loss": 0.1374036626557246,
+        "validation_loss": 0.20835551700922622,
+        "learning_rate": 0.0001475728155339806,
+        "checkpoint": "/content/CodeFix_AI/models/fine_tuned_model/checkpoint_epoch_1"
+    },
+    {
+        "epoch": 2,
+        "training_loss": 0.09734320615584784,
+        "validation_loss": 0.20916281812706916,
+        "learning_rate": 7.37864077669903e-05,
+        "checkpoint": "/content/CodeFix_AI/models/fine_tuned_model/checkpoint_epoch_2"
+    },
+    {
+        "epoch": 3,
+        "training_loss": 0.07588368824017018,
+        "validation_loss": 0.21478805780222937,
+        "learning_rate": 0.0,
+        "checkpoint": "/content/CodeFix_AI/models/fine_tuned_model/checkpoint_epoch_3"
+    }
+]
