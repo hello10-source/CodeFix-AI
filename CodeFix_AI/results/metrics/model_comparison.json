@@ -1,0 +1,14 @@
+{
+    "baseline": {
+        "Exact Match (%)": 0.0,
+        "Code Similarity (%)": 39.78,
+        "Syntax Validity (%)": 17.54,
+        "Average Latency (seconds)": 22.95
+    },
+    "fine_tuned": {
+        "Exact Match (%)": 1.75,
+        "Code Similarity (%)": 93.02,
+        "Syntax Validity (%)": 12.28,
+        "Average Latency (seconds)": 40.92
+    }
+}

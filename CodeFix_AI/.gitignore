@@ -1,0 +1,70 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Model weights and checkpoints
+models/**/*.safetensors
+models/**/*.bin
+models/**/*.pt
+models/**/*.pth
+models/**/*.gguf
+
+# Large processed datasets
+data/processed/bugsinpy_all/
+data/processed/
+
+# Model checkpoints
+models/
+
+data/raw/BugsInPy/
+
+# Large project backup
+CodeFix_AI.zip
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Model files
+*.pt
+*.pth
+*.safetensors
+# Python environment
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Private credentials
+.env
+.streamlit/secrets.toml
+
+# Large model files
+*.pt
+*.pth
+*.safetensors
+
+# Large backup archive
+CodeFix_AI.zip
+
+/CodeFix_AI/
+CodeFix_AI.zip
+.venv/
+.env
+
+/CodeFix_AI/
+/CodeFix_AI.zip
+.venv/
+.env
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.safetensors

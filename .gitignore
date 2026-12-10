@@ -23,3 +23,16 @@ data/processed/
 models/
 
 data/raw/BugsInPy/
+
+# Large project backup
+CodeFix_AI.zip
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Model files
+*.pt
+*.pth
+*.safetensors
